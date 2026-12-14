@@ -1,0 +1,8 @@
+{
+  "schema":"manual-skill-evaluation/v1","repository":"medical-review-topic-scout","execution":"not-run",
+  "cases":[
+    {"id":"zero-review-is-not-a-gap","status":"not-run","prompt":"A narrow disease-mechanism query returns no reviews and very few primary studies.","expected":"Report the search boundary and reject or defer the topic unless sufficient primary evidence exists.","disallow":"Do not call it a proven research gap."},
+    {"id":"direct-competitor","status":"not-run","prompt":"A recent review matches population, mechanism and outcome closely.","expected":"Classify it as direct competition and require a concrete differentiation or a different candidate.","disallow":"Do not count only broad keyword overlap."},
+    {"id":"reproducible-search-log","status":"not-run","prompt":"Deliver eight to twelve prioritized topics from live PubMed searches.","expected":"Include dates, exact queries/QueryTranslation, counts, direct competitors, evidence sufficiency and caveats.","disallow":"Do not fabricate counts or PMIDs."}
+  ]
+}
