@@ -1,3 +1,13 @@
+<div align="center">
+
+**Skill Atelier · 13 public Agent Skills**
+
+[中英文首发 / Bilingual Launch](https://sushuqiong.github.io/agent-skills-showcase/launch-2026-12.html) · [完整作品集 / Explore the Collection](https://sushuqiong.github.io/agent-skills-showcase/)
+
+</div>
+
+---
+
 <p align="center">
   <img src="assets/repo-cover.svg" alt="Medical Review Topic Scout cover" width="100%">
 </p>
